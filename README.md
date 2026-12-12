@@ -137,7 +137,7 @@ När spelaren väljer en svårighetsgrad uppdateras den direkt och visas sedan p
   Bakgrundsbilder, knappar och layout hanteras via egna klasser (`Menu`, `MenuButton` m.fl.), vilket gör det enkelt att byta grafik eller utöka gränssnittet.
 
 - **Exempelspel ingår**  
-  Projektet innehåller minst ett fullständigt minispel (t.ex. QuickMathGame) som visar hur logik, timer, poängräkning och eventavslutning fungerar.
+  Projektet innehåller tio färdiga minispel (se listan nedan) som visar hur logik, timer, poängräkning och eventavslutning fungerar.
 
 ---
 
@@ -180,8 +180,8 @@ Användaren ser tre alternativ: Play, Options och Exit, samt aktuell svårighets
 
 - Mus: Klicka på alternativ
 - Tangentbord:
-  - W / S – Flytta mellan menyval
-  - Enter – Välj markerat alternativ
+  - W / S eller ↑ / ↓ – Flytta mellan menyval
+  - Enter eller mellanslag – Välj markerat alternativ
   - Esc – Stänger hela programmet
 
 **Starta ett spel**
